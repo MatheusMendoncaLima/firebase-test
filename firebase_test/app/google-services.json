@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "187761150450",
+    "project_id": "fir-test-efd6f",
+    "storage_bucket": "fir-test-efd6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187761150450:android:3a26d75beedfac0622836b",
+        "android_client_info": {
+          "package_name": "me.texels.firebaseTest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGe15k2TRelyGRFsZzsNnxRFIn27d0cik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
